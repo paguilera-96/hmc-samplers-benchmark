@@ -1,0 +1,35 @@
+Gaussian-50   RWM    ESS/kgrad    0.12* (thesis   0.21*)  Rhat 1.562  mean 0.38 sd 0.18  grads 40k  0.3s
+Gaussian-50   MALA   ESS/kgrad    2.44* (thesis   1.96*)  Rhat 1.073  mean 0.32 sd 0.14  grads 16k  0.2s
+Gaussian-50   HMC    ESS/kgrad   29.79  (thesis  29.88 )  Rhat 1.002  mean 0.03 sd 0.03  grads 80k  0.6s
+Gaussian-50   RHMC   ESS/kgrad   28.53  (thesis  29.19 )  Rhat 1.002  mean 0.04 sd 0.03  grads 81k  0.6s
+Gaussian-50   GHMC   ESS/kgrad   19.35  (thesis  17.77 )  Rhat 1.005  mean 0.05 sd 0.04  grads 80k  1.0s
+Gaussian-50   NUTS   ESS/kgrad   28.49  (thesis  24.18 )  Rhat 1.001  mean 0.03 sd 0.02  grads 257k  5.0s
+Gaussian-50   MCLMC  ESS/kgrad   11.92  (thesis   7.52 )  Rhat 1.013  mean 0.04 sd 0.03  grads 80k  2.9s
+Banana-2      RWM    ESS/kgrad    7.77  (thesis   8.39 )  Rhat 1.022  mean 0.02 sd 0.08  grads 40k  0.2s
+Banana-2      MALA   ESS/kgrad    7.68* (thesis   9.37*)  Rhat 1.032  mean 0.29 sd 0.46  grads 16k  0.2s
+Banana-2      HMC    ESS/kgrad    6.74  (thesis   0.10*)  Rhat 1.005  mean 0.08 sd 0.20  grads 80k  0.5s
+Banana-2      RHMC   ESS/kgrad    7.75  (thesis  10.95*)  Rhat 1.004  mean 0.15 sd 0.28  grads 76k  0.5s
+Banana-2      GHMC   ESS/kgrad    1.11  (thesis   6.59 )  Rhat 1.041  mean 0.05 sd 0.06  grads 80k  0.8s
+Banana-2      NUTS   ESS/kgrad    1.14  (thesis   3.46 )  Rhat 1.046  mean 0.05 sd 0.17  grads 75k  1.3s
+Banana-2      MCLMC  ESS/kgrad    6.55  (thesis   4.12 )  Rhat 1.012  mean 0.03 sd 0.09  grads 80k  1.8s
+Logistic-31   RWM    ESS/kgrad    0.59* (thesis   0.55*)  Rhat 1.115  mean 0.39 sd 0.12  grads 40k  1.4s
+Logistic-31   MALA   ESS/kgrad    3.50* (thesis   1.19*)  Rhat 1.078  mean 0.28 sd 0.10  grads 16k  0.7s
+Logistic-31   HMC    ESS/kgrad   37.89  (thesis  39.40 )  Rhat 1.001  mean 0.04 sd 0.03  grads 80k  2.8s
+Logistic-31   RHMC   ESS/kgrad   32.60  (thesis  30.45 )  Rhat 1.002  mean 0.03 sd 0.03  grads 79k  2.9s
+Logistic-31   GHMC   ESS/kgrad   24.32  (thesis  28.65 )  Rhat 1.002  mean 0.04 sd 0.03  grads 80k  3.1s
+Logistic-31   NUTS   ESS/kgrad   29.58  (thesis  29.69 )  Rhat 1.000  mean 0.02 sd 0.03  grads 246k  12.7s
+Logistic-31   MCLMC  ESS/kgrad   13.34  (thesis   9.76 )  Rhat 1.008  mean 0.07 sd 0.04  grads 80k  7.0s
+8Schools-NCP  RWM    ESS/kgrad    2.83  (thesis   2.62 )  Rhat 1.024  mean 0.08 sd 0.07  grads 40k  0.6s
+8Schools-NCP  MALA   ESS/kgrad   16.15  (thesis  15.45 )  Rhat 1.004  mean 0.06 sd 0.06  grads 16k  0.4s
+8Schools-NCP  HMC    ESS/kgrad   40.88  (thesis  43.04 )  Rhat 1.001  mean 0.03 sd 0.04  grads 80k  1.3s
+8Schools-NCP  RHMC   ESS/kgrad   30.96  (thesis  32.32 )  Rhat 1.001  mean 0.03 sd 0.03  grads 80k  1.3s
+8Schools-NCP  GHMC   ESS/kgrad   49.97  (thesis  53.13 )  Rhat 1.001  mean 0.03 sd 0.04  grads 80k  1.6s
+8Schools-NCP  NUTS   ESS/kgrad   52.84  (thesis  54.68 )  Rhat 1.000  mean 0.02 sd 0.02  grads 64k  2.0s
+8Schools-NCP  MCLMC  ESS/kgrad   29.89  (thesis  31.16 )  Rhat 1.003  mean 0.04 sd 0.04  grads 80k  3.2s
+Funnel-10     RWM    ESS/kgrad    0.49* (thesis   0.10*)  Rhat 1.190  mean 0.33 sd 0.71  grads 40k  0.3s
+Funnel-10     MALA   ESS/kgrad    1.35* (thesis   0.61*)  Rhat 1.149  mean 0.09 sd 0.83  grads 16k  0.2s
+Funnel-10     HMC    ESS/kgrad    0.69* (thesis   1.60*)  Rhat 1.070  mean 0.18 sd 0.60  grads 80k  0.8s
+Funnel-10     RHMC   ESS/kgrad    0.19* (thesis   0.20*)  Rhat 1.168  mean 0.22 sd 0.52  grads 80k  0.7s
+Funnel-10     GHMC   ESS/kgrad    0.72* (thesis   0.37*)  Rhat 1.083  mean 0.03 sd 0.69  grads 80k  1.1s
+Funnel-10     NUTS   ESS/kgrad    0.53* (thesis   0.31*)  Rhat 1.033  mean 0.33 sd 0.54  grads 238k  4.7s
+Funnel-10     MCLMC  ESS/kgrad    0.21* (thesis   0.06*)  Rhat 1.152  mean 0.14 sd 0.58  grads 80k  2.9s

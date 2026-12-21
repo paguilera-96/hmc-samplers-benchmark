@@ -1,0 +1,42 @@
+{
+ "Banana-2 RWM": {
+  "seeds": 20,
+  "unreliable_runs": 2,
+  "ess_per_kgrad_median": 6.478253706619213
+ },
+ "Banana-2 MALA": {
+  "seeds": 20,
+  "unreliable_runs": 20,
+  "ess_per_kgrad_median": 2.8180116574825353
+ },
+ "Banana-2 HMC": {
+  "seeds": 20,
+  "unreliable_runs": 2,
+  "ess_per_kgrad_median": 3.8059670765635665
+ },
+ "Banana-2 RHMC": {
+  "seeds": 20,
+  "unreliable_runs": 1,
+  "ess_per_kgrad_median": 4.987144043760685
+ },
+ "Banana-2 GHMC": {
+  "seeds": 20,
+  "unreliable_runs": 4,
+  "ess_per_kgrad_median": 1.3961910511227673
+ },
+ "Banana-2 NUTS": {
+  "seeds": 20,
+  "unreliable_runs": 3,
+  "ess_per_kgrad_median": 6.023946024528543
+ },
+ "Banana-2 MCLMC": {
+  "seeds": 20,
+  "unreliable_runs": 0,
+  "ess_per_kgrad_median": 5.341270100639061
+ },
+ "Funnel-10 NUTS": {
+  "seeds": 20,
+  "unreliable_runs": 19,
+  "ess_per_kgrad_median": 0.3038226967713995
+ }
+}
